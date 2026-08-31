@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: aaannnddtheenn
+  annotations:
+    github.com/project-slug: lholmquist/aaannnddtheenn
+spec:
+  type: other
+  lifecycle: unknown
+  owner: user:default/lholmquist
